@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meilleur Styliste Modéliste Ivoirien - Créateur de Mode de luxe | WAFA Haute Couture</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .dropdown:hover .dropdown-menu {
+            display: block;
+        }
+        .product-card:hover .product-actions {
+            opacity: 1;
+        }
+        .newsletter-input {
+            border: none;
+            border-bottom: 1px solid white;
+            background: transparent;
+            color: white;
+            padding-bottom: 8px;
+            width: 100%;
+        }
+        .newsletter-input::placeholder {
+            color: rgba(255,255,255,0.7);
+        }
+        .newsletter-input:focus {
+            outline: none;
+            border-bottom: 2px solid white;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-white">
+    <!-- Top Bar -->
+    <div class="bg-black text-white text-sm py-2 px-4 flex justify-between items-center">
+        <div>
+            <span>Livraison nationale & internationale</span>
+        </div>
+        <div class="flex space-x-4">
+            <a href="#" class="hover:text-gray-300">FR</a>
+            <a href="#" class="hover:text-gray-300">EN</a>
+            <a href="https://wafahautecouture.com/my-account/" class="hover:text-gray-300">Connexion / Inscription</a>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="sticky top-0 z-50 bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <div class="flex items-center">
+                <a href="https://wafahautecouture.com/" class="text-2xl font-bold">
+                    <img src="https://wafahautecouture.com/wp-content/uploads/2020/10/Logo-Blanc.png" alt="WAFA Haute Couture" class="h-12">
+                </a>
+            </div>
+
+            <!-- Main Navigation -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="https://wafahautecouture.com/" class="font-medium hover:text-gray-600">Nouveautés</a>
+                <div class="dropdown relative">
+                    <button class="font-medium hover:text-gray-600 flex items-center">
+                        Collections <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                    </button>
+                    <div class="dropdown-menu absolute hidden bg-white shadow-lg mt-2 py-2 w-48">
+                        <a href="https://wafahautecouture.com/product-category/femmes/" class="block px-4 py-2 hover:bg-gray-100">Femmes</a>
+                        <a href="https://wafahautecouture.com/product-category/hommes/" class="block px-4 py-2 hover:bg-gray-100">Hommes</a>
+                        <a href="https://wafahautecouture.com/collections/enfants" class="block px-4 py-2 hover:bg-gray-100">Enfants</a>
+                    </div>
+                </div>
+                <a href="https://wafahautecouture.com/cartes-cadeaux" class="font-medium hover:text-gray-600">Cartes cadeaux</a>
+                <a href="https://wafahautecouture.com/galerie" class="font-medium hover:text-gray-600">Galerie</a>
+                <a href="https://wafahautecouture.com/boutiques-wafa-vetements-de-luxe-robes-de-soiree-robes-de-mariee/" class="font-medium hover:text-gray-600">Boutiques</a>
+                <a href="https://wafahautecouture.com/a-propos-de-wafa-haute-couture-maison-de-couture-en-cote-d-ivoire" class="font-medium hover:text-gray-600">À propos</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-gray-700" id="mobile-menu-button">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+
+            <!-- Icons -->
+            <div class="flex items-center space-x-4">
+                <button class="text-gray-700 hover:text-black">
+                    <i class="fas fa-search"></i>
+                </button>
+                <a href="https://wafahautecouture.com/shopping-cart/" class="text-gray-700 hover:text-black relative">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="absolute -top-2 -right-2 bg-black text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">0</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-white absolute w-full left-0 shadow-lg py-2" id="mobile-menu">
+            <a href="https://wafahautecouture.com/" class="block px-4 py-2 hover:bg-gray-100">Nouveautés</a>
+            <div class="px-4 py-2">
+                <button class="flex items-center justify-between w-full" id="collections-toggle">
+                    Collections <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                </button>
+                <div class="hidden mt-2 pl-4" id="collections-menu">
+                    <a href="https://wafahautecouture.com/product-category/femmes/" class="block py-2 hover:bg-gray-100">Femmes</a>
+                    <a href="https://wafahautecouture.com/product-category/hommes/" class="block py-2 hover:bg-gray-100">Hommes</a>
+                    <a href="https://wafahautecouture.com/collections/enfants" class="block py-2 hover:bg-gray-100">Enfants</a>
+                </div>
+            </div>
+            <a href="https://wafahautecouture.com/cartes-cadeaux" class="block px-4 py-2 hover:bg-gray-100">Cartes cadeaux</a>
+            <a href="https://wafahautecouture.com/galerie" class="block px-4 py-2 hover:bg-gray-100">Galerie</a>
+            <a href="https://wafahautecouture.com/boutiques-wafa-vetements-de-luxe-robes-de-soiree-robes-de-mariee/" class="block px-4 py-2 hover:bg-gray-100">Boutiques</a>
+            <a href="https://wafahautecouture.com/a-propos-de-wafa-haute-couture-maison-de-couture-en-cote-d-ivoire" class="block px-4 py-2 hover:bg-gray-100">À propos</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gray-100 py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">WAFA Haute Couture</h1>
+            <p class="text-xl md:text-2xl mb-8">Styliste modéliste ivoirien – créateur de mode de luxe à Abidjan</p>
+            <a href="#new-arrivals" class="bg-black text-white px-8 py-3 inline-block hover:bg-gray-800 transition">Découvrir les nouveautés</a>
+        </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section id="new-arrivals" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12 text-center">NOUVEAUTÉS</h2>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="product-card relative group">
+                    <div class="relative overflow-hidden">
+                        <img src="https://wafahautecouture.com/wp-content/uploads/2024/11/3-450x675.webp" alt="Robe de cérémonie en pagne tisse" class="w-full h-auto transition duration-300 group-hover:scale-105">
+                        <div class="product-actions absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0 transition-opacity duration-300">
+                            <a href="https://wafahautecouture.com/?add-to-cart=17656" class="bg-white text-black px-6 py-2 mx-1 hover:bg-gray-200">Ajouter au panier</a>
+                            <a href="javascript:void(0);" class="bg-white text-black px-6 py-2 mx-1 hover:bg-gray-200">Vue Rapide</a>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <a href="https://wafahautecouture.com/product/robe-de-ceremonie-en-pagne-tisse/" class="text-lg font-medium hover:text-gray-600">Robe de cérémonie en pagne tisse</a>
+                        <p class="text-gray-900 font-bold mt-1">130,000 CFA</p>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card relative group">
+                    <div class="relative overflow-hidden">
+                        <img src="https://wafahautecouture.com/wp-content/uploads/2024/11/13-1-450x675.webp" alt="Robe de soirée en dentelle et Wax pour les grandes cérémonies" class="w-full h-auto transition duration-300 group-hover:scale-105">
+                        <div class="product-actions absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0 transition-opacity duration-300">
+                            <a href="https://wafahautecouture.com/?add-to-cart=17652" class="bg-white text-black px-6 py-2 mx-1 hover:bg-gray-200">Ajouter au panier</a>
+                            <a href="javascript:void(0);" class="bg-white text-black px-6 py-2 mx-1 hover:bg-gray-200">Vue Rapide</a>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <a href="https://wafahautecouture.com/product/robe-de-soiree-en-dentelle-et-wax-pour-les-grandes-ceremonies/" class="text-lg font-medium hover:text-gray-600">Robe de soirée en dentelle et Wax pour les grandes cérémonies</a>
+                        <p class="text-gray-900 font-bold mt-1">350,000 CFA</p>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card relative group">
+                    <div class="relative overflow-hidden">
+                        <img src="https://wafahautecouture.com/wp-content/uploads/2024/11/12-1-1-450x675.webp" alt="Robe de soirée en wax et dentelle noire transparente" class="w-full h-auto transition duration-300 group-hover:scale-105">
+                        <div class="product-actions absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0 transition-opacity duration-300">
+                            <a href="https://wafahautecouture.com/?add-to-cart=17646" class="bg-white text-black px-6 py-2 mx-1 hover:bg-gray-200">Ajouter au panier</a>
+                            <a href="javascript:void(0);" class="bg-white text-black px-6 py-2 mx-1 hover:bg-gray-200">Vue Rapide</a>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <a href="https://wafahautecouture.com/product/robe-de-soiree-en-wax-noir-et-dentelle-transparente-tenue-de-grande-ceremonie/" class="text-lg font-medium hover:text-gray-600">Robe de soirée en wax et dentelle noire transparente</a>
+                        <p class="text-gray-900 font-bold mt-1">375,000 CFA</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="https://wafahautecouture.com/product-category/nouveautes-mode-pour-la-femme-africaine-styliste-modeliste-ivoirien" class="border border-black px-8 py-3 inline-block hover:bg-black hover:text-white transition">Voir Plus</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bridal Dresses -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12 text-center">ROBES DE MARIÉES</h2>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="product-card relative group">
+                    <div class="relative overflow-hidden">
+                        <img src="https://wafahautecouture.com/wp-content/uploads/2024/11/2-1-450x675.webp" alt="Robe de mariée - Europe style sirène Européenne couleur blanc casse" class="w-full h-auto transition duration-300 group-hover:scale-105">
+                        <div class="product-actions absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0 transition-opacity duration-300">
+                            <a href="https://wafahautecouture.com/?add-to-cart=17605" class="bg-white text-black px-6 py-2 mx-1 hover:bg-gray-200">Ajouter au panier</a>
+                            <a href="javascript:void(0);" class="bg-white text-black px-6 py-2 mx-1 hover:bg-gray-200">Vue Rapide</a>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <a href="https://wafahautecouture.com/product/robe-de-mariee-europe-style-sirene-europeenne-couleur-blanc-casse/" class="text-lg font-medium hover:text-gray-600">Robe de mariée – Europe style sirène Européenne couleur blanc casse</a>
+                        <p class="text-gray-900 font-bold mt-1">750,000 CFA</p>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card relative group">
+                    <div class="relative overflow-hidden">
+                        <div class="absolute top-2 right-2 bg-red-600 text-white px-2 py-1 text-xs font-bold">-29%</div>
+                        <div class="absolute top-2 left-2 bg-black text-white px-2 py-1 text-xs font-bold">Limitée</div>
+                        <img src="https://wafahautecouture.com/wp-content/uploads/2021/11/72-1-450x675.jpg" alt="Robe de mariée #72" class="w-full h-auto transition duration-300 group-hover:scale-105">
+                        <div class="product-actions absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0 transition-opacity duration-300">
+                            <a href="https://wafahautecouture.com/?add-to-cart=3165" class="bg-white text-black px-6 py-2 mx-1 hover:bg-gray-200">Ajouter au panier</a>
+                            <a href="javascript:void(0);" class="bg-white text-black px-6 py-2 mx-1 hover:bg-gray-200">Vue Rapide</a>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <a href="https://wafahautecouture.com/product/robe-de-mariee-72/" class="text-lg font-medium hover:text-gray-600">Robe de mariée #72</a>
+                        <p class="text-gray-500 line-through">700,000 CFA</p>
+                        <p class="text-gray-900 font-bold">500,000 CFA</p>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card relative group">
+                    <div class="relative overflow-hidden">
+                        <div class="absolute top-2 right-2 bg-red-600 text-white px-2 py-1 text-xs font-bold">-26%</div>
+                        <div class="absolute top-2 left-2 bg-black text-white px-2 py-1 text-xs font-bold">Limitée</div>
+                        <img src="https://wafahautecouture.com/wp-content/uploads/2021/11/71-1-450x675.jpg" alt="Robe de mariée #71" class="w-full h-auto transition duration-300 group-hover:scale-105">
+                        <div class="product-actions absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0 transition-opacity duration-300">
+                            <a href="https://wafahautecouture.com/?add-to-cart=3163" class="bg-white text-black px-6 py-2 mx-1 hover:bg-gray-200">Ajouter au panier</a>
+                            <a href="javascript:void(0);" class="bg-white text-black px-6 py-2 mx-1 hover:bg-gray-200">Vue Rapide</a>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <a href="https://wafahautecouture.com/product/robe-de-mariee-71/" class="text-lg font-medium hover:text-gray-600">Robe de mariée #71</a>
+                        <p class="text-gray-500 line-through">475,000 CFA</p>
+                        <p class="text-gray-900 font-bold">350,000 CFA</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="https://wafahautecouture.com/robes-de-mariee/" class="border border-black px-8 py-3 inline-block hover:bg-black hover:text-white transition">Voir Plus</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gift Cards -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12 text-center">CARTES CADEAUX</h2>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Product 1 -->
+                <div class="product-card relative group">
+                    <div class="relative overflow-hidden">
+                        <img src="https://wafahautecouture.com/wp-content/uploads/2023/09/6-1-450x319.png" alt="Carte argent" class="w-full h-auto transition duration-300 group-hover:scale-105">
+                        <div class="product-actions absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0 transition-opacity duration-300">
+                            <a href="https://wafahautecouture.com/?add-to-cart=14109" class="bg-white text-black px-6 py-2 mx-1 hover:bg-gray-200">Ajouter au panier</a>
+                            <a href="javascript:void(0);" class="bg-white text-black px-6 py-2 mx-1 hover:bg-gray-200">Vue Rapide</a>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <a href="https://wafahautecouture.com/product/silver-card/" class="text-lg font-medium hover:text-gray-600">Carte argent</a>
+                        <p class="text-gray-900 font-bold mt-1">200,000 CFA</p>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card relative group">
+                    <div class="relative overflow-hidden">
+                        <img src="https://wafahautecouture.com/wp-content/uploads/2023/09/4-1-450x319.png" alt="Carte bleue" class="w-full h-auto transition duration-300 group-hover:scale-105">
+                        <div class="product-actions absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0 transition-opacity duration-300">
+                            <a href="https://wafahautecouture.com/?add-to-cart=14107" class="bg-white text-black px-6 py-2 mx-1 hover:bg-gray-200">Ajouter au panier</a>
+                            <a href="javascript:void(0);" class="bg-white text-black px-6 py-2 mx-1 hover:bg-gray-200">Vue Rapide</a>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <a href="https://wafahautecouture.com/product/indigo-card-2/" class="text-lg font-medium hover:text-gray-600">Carte bleue</a>
+                        <p class="text-gray-900 font-bold mt-1">150,000 CFA</p>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card relative group">
+                    <div class="relative overflow-hidden">
+                        <img src="https://wafahautecouture.com/wp-content/uploads/2023/09/5-450x319.png" alt="Carte verte" class="w-full h-auto transition duration-300 group-hover:scale-105">
+                        <div class="product-actions absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0 transition-opacity duration-300">
+                            <a href="https://wafahautecouture.com/?add-to-cart=14102" class="bg-white text-black px-6 py-2 mx-1 hover:bg-gray-200">Ajouter au panier</a>
+                            <a href="javascript:void(0);" class="bg-white text-black px-6 py-2 mx-1 hover:bg-gray-200">Vue Rapide</a>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <a href="https://wafahautecouture.com/product/indigo-card/" class="text-lg font-medium hover:text-gray-600">Carte verte</a>
+                        <p class="text-gray-900 font-bold mt-1">100,000 CFA</p>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card relative group">
+                    <div class="relative overflow-hidden">
+                        <img src="https://wafahautecouture.com/wp-content/uploads/2023/09/Gold-Black-Elegant-Thank-You-Card-2-450x319.png" alt="Carte noire" class="w-full h-auto transition duration-300 group-hover:scale-105">
+                        <div class="product-actions absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0 transition-opacity duration-300">
+                            <a href="https://wafahautecouture.com/?add-to-cart=14069" class="bg-white text-black px-6 py-2 mx-1 hover:bg-gray-200">Ajouter au panier</a>
+                            <a href="javascript:void(0);" class="bg-white text-black px-6 py-2 mx-1 hover:bg-gray-200">Vue Rapide</a>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <a href="https://wafahautecouture.com/product/carte-cadeau-indigo-silver/" class="text-lg font-medium hover:text-gray-600">Carte noire</a>
+                        <p class="text-gray-900 font-bold mt-1">50,000 CFA</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-16 bg-black text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-3xl font-bold mb-6">Rejoignez notre newsletter</h2>
+                <p class="mb-8">Restez en contact avec nous pour connaitre nos nouveautés, nos offres spéciales et nos ventes éphémères. Vous pouvez vous désabonner à tout moment.</p>
+                
+                <form class="flex flex-col sm:flex-row gap-4">
+                    <input type="email" placeholder="Email" class="newsletter-input flex-grow text-center sm:text-left">
+                    <button type="submit" class="bg-white text-black px-8 py-3 hover:bg-gray-200 transition">REJOINDRE</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="py-12 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+                <div class="p-4">
+                    <div class="text-4xl mb-4">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3 class="font-bold mb-2">Livraison</h3>
+                    <p class="text-gray-600">Nationale & internationale</p>
+                </div>
+                
+                <div class="p-4">
+                    <div class="text-4xl mb-4">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3 class="font-bold mb-2">Cartes Cadeaux</h3>
+                    <p class="text-gray-600">Recevez des cadeaux surprises</p>
+                </div>
+                
+                <div class="p-4">
+                    <div class="text-4xl mb-4">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="font-bold mb-2">Assistante disponible</h3>
+                    <p class="text-gray-600">Contactez nous via mail ou par chat</p>
+                </div>
+                
+                <div class="p-4">
+                    <div class="text-4xl mb-4">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3 class="font-bold mb-2">Paiement sécurisé</h3>
+                    <p class="text-gray-600">Mobile money, PayPal,…</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <img src="https://wafahautecouture.com/wp-content/uploads/2020/10/Logo-Blanc.png" alt="WAFA Haute Couture" class="h-12 mb-4">
+                    <p>Styliste modéliste ivoirien – créateur de mode de luxe à Abidjan</p>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Catégories</h3>
+                    <ul class="space-y-2">
+                        <li><a href="https://wafahautecouture.com/product-category/veste-en-pagne-2/" class="hover:text-gray-300">VESTE EN PAGNE</a></li>
+                        <li><a href="https://wafahautecouture.com/product-category/carte-cadeau/" class="hover:text-gray-300">CARTE CADEAU</a></li>
+                        <li><a href="https://wafahautecouture.com/product-category/femmes/" class="hover:text-gray-300">FEMMES</a></li>
+                        <li><a href="https://wafahautecouture.com/product-category/hommes/" class="hover:text-gray-300">HOMMES</a></li>
+                        <li><a href="https://wafahautecouture.com/product-category/robe-en-pagne/" class="hover:text-gray-300">ROBE EN PAGNE</a></li>
+                        <li><a href="https://wafahautecouture.com/product-category/robe-de-mariee/" class="hover:text-gray-300">ROBE DE MARIÉE</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Liens rapides</h3>
+                    <ul class="space-y-2">
+                        <li><a href="https://wafahautecouture.com/" class="hover:text-gray-300">Nouveautés</a></li>
+                        <li><a href="https://wafahautecouture.com/product-category/femmes/" class="hover:text-gray-300">Collections Femmes</a></li>
+                        <li><a href="https://wafahautecouture.com/product-category/hommes/" class="hover:text-gray-300">Collections Hommes</a></li>
+                        <li><a href="https://wafahautecouture.com/cartes-cadeaux" class="hover:text-gray-300">Cartes cadeaux</a></li>
+                        <li><a href="https://wafahautecouture.com/galerie" class="hover:text-gray-300">Galerie</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Contact</h3>
+                    <p class="mb-4">Besoin d'aide? Contactez-nous sur WhatsApp</p>
+                    <a href="https://api.whatsapp.com/send?phone=22587655665" class="bg-green-600 text-white px-4 py-2 inline-flex items-center hover:bg-green-700">
+                        <i class="fab fa-whatsapp mr-2"></i> Discuter sur WhatsApp
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 WAFA Haute Couture. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://api.whatsapp.com/send?phone=22587655665" class="fixed bottom-6 right-6 bg-green-600 text-white p-3 rounded-full shadow-lg hover:bg-green-700 transition">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Collections menu toggle for mobile
+        document.getElementById('collections-toggle').addEventListener('click', function() {
+            const menu = document.getElementById('collections-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Product quick view modal would go here
+        // This is just a placeholder for the functionality
+        document.querySelectorAll('[href="javascript:void(0);"]').forEach(button => {
+            button.addEventListener('click', function(e) {
+                e.preventDefault();
+                alert('Quick view functionality would show product details here');
+            });
+        });
+    </script>
+</body>
+</html>
